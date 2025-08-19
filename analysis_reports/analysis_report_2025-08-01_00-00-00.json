@@ -8,17 +8,17 @@
         {
           "market": "US Equities (S&P 500)",
           "sentiment": "利好",
-          "reasoning": "美国就业报告远超预期，失业率降至历史低点，表明美国经济强劲，提振市场信心，利好股市"
+          "reasoning": "强劲的就业报告和历史性低失业率表明美国经济强劲，提振投资者信心，利好股市。"
         },
         {
           "market": "Euro/USD Exchange Rate",
           "sentiment": "利空",
-          "reasoning": "强劲的美国经济数据可能导致美元升值，从而对欧元汇率造成压力"
+          "reasoning": "积极的美国经济数据可能导致美联储采取更鹰派的货币政策立场，从而支撑美元走强，导致欧元兑美元汇率下跌。"
         },
         {
           "market": "Gold",
           "sentiment": "利空",
-          "reasoning": "美国经济向好通常被视为避险资产黄金的利空因素"
+          "reasoning": "经济强劲和美元走强通常会降低对避险资产黄金的需求，因为投资者更倾向于风险资产。"
         }
       ],
       "black_swan_alert": {
@@ -36,17 +36,17 @@
         {
           "market": "US Equities (S&P 500)",
           "sentiment": "中性",
-          "reasoning": "欧元区通胀和货币政策对美国股市的影响较为间接，难以判断明确的市场走向"
+          "reasoning": "该推文主要关注欧元区内部问题，对美国股市的直接影响有限，但可能通过全球增长放缓间接产生轻微负面影响。"
         },
         {
           "market": "Euro/USD Exchange Rate",
-          "sentiment": "中性",
-          "reasoning": "维持紧缩货币政策可能对欧元汇率产生短期利空，但长期影响取决于欧元区经济的整体表现"
+          "sentiment": "利空",
+          "reasoning": "欧洲央行持续紧缩货币政策以应对通胀，可能抑制经济增长，从而对欧元构成压力，导致欧元兑美元汇率下跌。"
         },
         {
           "market": "Gold",
           "sentiment": "利好",
-          "reasoning": "欧元区经济增长放缓和通胀压力可能增加对黄金等避险资产的需求"
+          "reasoning": "欧元区经济增长放缓的担忧以及持续的通胀压力可能增加对避险资产黄金的需求。"
         }
       ],
       "black_swan_alert": {
@@ -64,24 +64,24 @@
         {
           "market": "US Equities (S&P 500)",
           "sentiment": "利空",
-          "reasoning": "地区紧张局势升级可能引发全球市场风险规避情绪，从而对美国股市造成负面影响"
+          "reasoning": "地区冲突加剧可能扰乱全球供应链、能源市场，并增加地缘政治不确定性，从而对全球股市（包括标普500）造成负面影响。"
         },
         {
           "market": "Euro/USD Exchange Rate",
           "sentiment": "利空",
-          "reasoning": "地缘政治风险通常被视为风险规避因素，可能导致美元等避险货币升值"
+          "reasoning": "国际地缘政治紧张局势通常会促使投资者转向美元这一传统避险货币，从而导致美元走强，欧元兑美元汇率下跌。"
         },
         {
           "market": "Gold",
           "sentiment": "利好",
-          "reasoning": "地缘政治不稳定通常会增加对黄金等避险资产的需求"
+          "reasoning": "地区冲突升级的威胁会显著增加地缘政治风险，促使投资者寻求避险资产，从而推高黄金价格。"
         }
       ],
       "black_swan_alert": {
         "is_alert": true,
         "category": "Major Military Conflict",
-        "severity": "Medium",
-        "alert_reason": "东海局势紧张升级，外交谈判破裂，存在军事冲突的风险，可能对全球经济和金融市场造成严重冲击"
+        "severity": "High",
+        "alert_reason": "国际外交谈判破裂，地区紧张局势升级，暗示东海地区（通常指南海或东海）可能爆发大规模军事冲突，对全球稳定构成严重威胁。"
       }
     },
     {
@@ -92,17 +92,17 @@
         {
           "market": "US Equities (S&P 500)",
           "sentiment": "中性",
-          "reasoning": "G7峰会关于气候变化的讨论对市场的影响较为间接和长期"
+          "reasoning": "G7气候峰会是例行外交事件，其成果通常是长期性的，对短期市场没有直接重大影响。"
         },
         {
           "market": "Euro/USD Exchange Rate",
           "sentiment": "中性",
-          "reasoning": "此次峰会内容对汇率影响有限"
+          "reasoning": "气候峰会和国际合作的声明是宏观议题，不会对欧元/美元汇率产生直接或可预测的波动。"
         },
         {
           "market": "Gold",
           "sentiment": "中性",
-          "reasoning": "该声明对黄金市场的影响不大"
+          "reasoning": "气候峰会不涉及短期经济或地缘政治风险，因此对作为避险资产的黄金需求影响不大。"
         }
       ],
       "black_swan_alert": {
@@ -120,17 +120,17 @@
         {
           "market": "US Equities (S&P 500)",
           "sentiment": "利好",
-          "reasoning": "美日贸易协议降低关税，利好相关产业，提振市场信心"
+          "reasoning": "美日之间达成重要的双边贸易协议，特别是在科技和汽车领域，将降低关税，促进贸易和企业利润，利好美国股市。"
         },
         {
           "market": "Euro/USD Exchange Rate",
           "sentiment": "中性",
-          "reasoning": "美日贸易协议主要影响亚太地区，对欧元美元汇率的影响有限"
+          "reasoning": "该协议主要影响美日之间的贸易关系和太平洋地区的贸易流，对欧元与美元的汇率影响有限且间接。"
         },
         {
           "market": "Gold",
-          "sentiment": "中性",
-          "reasoning": "贸易协议对黄金市场的影响相对有限"
+          "sentiment": "利空",
+          "reasoning": "重要的贸易协议降低了不确定性，可能提振经济增长预期，从而降低对避险资产黄金的需求。"
         }
       ],
       "black_swan_alert": {

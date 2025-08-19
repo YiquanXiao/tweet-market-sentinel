@@ -318,7 +318,7 @@ def analyze_tweets_with_gemini(
     tweets_filepath: str,
     markets_list: List[str],
     google_api_key: str,
-    model_name: str = "gemini-1.5-flash"
+    model_name: str = "gemini-2.5-flash"
 ) -> Optional[str]:
     """
     读取推文文件，构建Prompt，调用Gemini API进行分析，并返回结果。
@@ -466,7 +466,8 @@ if __name__ == '__main__':
     analysis_result_str = analyze_tweets_with_gemini(
         tweets_filepath=saved_tweets_path,
         markets_list=markets,
-        google_api_key=my_google_api_key
+        google_api_key=my_google_api_key, 
+        model_name="gemini-2.5-flash"
     )
 
     # 保存分析报告
