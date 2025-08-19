@@ -1,0 +1,32 @@
+[
+    {
+        "id": "182510101010101010",
+        "author_username": "USTreasury",
+        "text": "BREAKING: The latest US jobs report far exceeds expectations, with unemployment dropping to a historic low. This is a clear sign of a robust and resilient American economy. Confidence is high.",
+        "created_at": "2025-08-18T13:00:00Z"
+    },
+    {
+        "id": "182510202020202020",
+        "author_username": "ECB_President",
+        "text": "Inflationary pressures in the Eurozone remain a primary concern. We must stay the course with tight monetary policy, which may unfortunately dampen short-term growth prospects for the bloc.",
+        "created_at": "2025-08-18T13:05:00Z"
+    },
+    {
+        "id": "182510303030303030",
+        "author_username": "UN_Spokesperson",
+        "text": "International diplomatic talks regarding the East Sea dispute have broken down without resolution. Tensions in the region are escalating, and we urge all parties to exercise maximum restraint.",
+        "created_at": "2025-08-18T13:10:00Z"
+    },
+    {
+        "id": "182510404040404040",
+        "author_username": "President_FR",
+        "text": "It was a pleasure to host the annual G7 summit on climate change today. International cooperation is key to securing a sustainable future for our planet.",
+        "created_at": "2025-08-18T13:15:00Z"
+    },
+    {
+        "id": "182510505050505050",
+        "author_username": "FinanceMinister_JP",
+        "text": "Japan has successfully negotiated a major bilateral trade deal with the United States, focused on reducing tariffs on technology and automotive components. This will reshape trade flows in the Pacific.",
+        "created_at": "2025-08-18T13:20:00Z"
+    }
+]

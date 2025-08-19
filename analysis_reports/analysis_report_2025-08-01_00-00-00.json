@@ -1,0 +1,144 @@
+{
+  "analysis_results": [
+    {
+      "tweet_id": "182510101010101010",
+      "author_username": "USTreasury",
+      "tweet_text": "BREAKING: The latest US jobs report far exceeds expectations, with unemployment dropping to a historic low. This is a clear sign of a robust and resilient American economy. Confidence is high.",
+      "market_impact": [
+        {
+          "market": "US Equities (S&P 500)",
+          "sentiment": "利好",
+          "reasoning": "美国就业报告远超预期，失业率降至历史低点，表明美国经济强劲，提振市场信心，利好股市"
+        },
+        {
+          "market": "Euro/USD Exchange Rate",
+          "sentiment": "利空",
+          "reasoning": "强劲的美国经济数据可能导致美元升值，从而对欧元汇率造成压力"
+        },
+        {
+          "market": "Gold",
+          "sentiment": "利空",
+          "reasoning": "美国经济向好通常被视为避险资产黄金的利空因素"
+        }
+      ],
+      "black_swan_alert": {
+        "is_alert": false,
+        "category": null,
+        "severity": null,
+        "alert_reason": null
+      }
+    },
+    {
+      "tweet_id": "182510202020202020",
+      "author_username": "ECB_President",
+      "tweet_text": "Inflationary pressures in the Eurozone remain a primary concern. We must stay the course with tight monetary policy, which may unfortunately dampen short-term growth prospects for the bloc.",
+      "market_impact": [
+        {
+          "market": "US Equities (S&P 500)",
+          "sentiment": "中性",
+          "reasoning": "欧元区通胀和货币政策对美国股市的影响较为间接，难以判断明确的市场走向"
+        },
+        {
+          "market": "Euro/USD Exchange Rate",
+          "sentiment": "中性",
+          "reasoning": "维持紧缩货币政策可能对欧元汇率产生短期利空，但长期影响取决于欧元区经济的整体表现"
+        },
+        {
+          "market": "Gold",
+          "sentiment": "利好",
+          "reasoning": "欧元区经济增长放缓和通胀压力可能增加对黄金等避险资产的需求"
+        }
+      ],
+      "black_swan_alert": {
+        "is_alert": false,
+        "category": null,
+        "severity": null,
+        "alert_reason": null
+      }
+    },
+    {
+      "tweet_id": "182510303030303030",
+      "author_username": "UN_Spokesperson",
+      "tweet_text": "International diplomatic talks regarding the East Sea dispute have broken down without resolution. Tensions in the region are escalating, and we urge all parties to exercise maximum restraint.",
+      "market_impact": [
+        {
+          "market": "US Equities (S&P 500)",
+          "sentiment": "利空",
+          "reasoning": "地区紧张局势升级可能引发全球市场风险规避情绪，从而对美国股市造成负面影响"
+        },
+        {
+          "market": "Euro/USD Exchange Rate",
+          "sentiment": "利空",
+          "reasoning": "地缘政治风险通常被视为风险规避因素，可能导致美元等避险货币升值"
+        },
+        {
+          "market": "Gold",
+          "sentiment": "利好",
+          "reasoning": "地缘政治不稳定通常会增加对黄金等避险资产的需求"
+        }
+      ],
+      "black_swan_alert": {
+        "is_alert": true,
+        "category": "Major Military Conflict",
+        "severity": "Medium",
+        "alert_reason": "东海局势紧张升级，外交谈判破裂，存在军事冲突的风险，可能对全球经济和金融市场造成严重冲击"
+      }
+    },
+    {
+      "tweet_id": "182510404040404040",
+      "author_username": "President_FR",
+      "tweet_text": "It was a pleasure to host the annual G7 summit on climate change today. International cooperation is key to securing a sustainable future for our planet.",
+      "market_impact": [
+        {
+          "market": "US Equities (S&P 500)",
+          "sentiment": "中性",
+          "reasoning": "G7峰会关于气候变化的讨论对市场的影响较为间接和长期"
+        },
+        {
+          "market": "Euro/USD Exchange Rate",
+          "sentiment": "中性",
+          "reasoning": "此次峰会内容对汇率影响有限"
+        },
+        {
+          "market": "Gold",
+          "sentiment": "中性",
+          "reasoning": "该声明对黄金市场的影响不大"
+        }
+      ],
+      "black_swan_alert": {
+        "is_alert": false,
+        "category": null,
+        "severity": null,
+        "alert_reason": null
+      }
+    },
+    {
+      "tweet_id": "182510505050505050",
+      "author_username": "FinanceMinister_JP",
+      "tweet_text": "Japan has successfully negotiated a major bilateral trade deal with the United States, focused on reducing tariffs on technology and automotive components. This will reshape trade flows in the Pacific.",
+      "market_impact": [
+        {
+          "market": "US Equities (S&P 500)",
+          "sentiment": "利好",
+          "reasoning": "美日贸易协议降低关税，利好相关产业，提振市场信心"
+        },
+        {
+          "market": "Euro/USD Exchange Rate",
+          "sentiment": "中性",
+          "reasoning": "美日贸易协议主要影响亚太地区，对欧元美元汇率的影响有限"
+        },
+        {
+          "market": "Gold",
+          "sentiment": "中性",
+          "reasoning": "贸易协议对黄金市场的影响相对有限"
+        }
+      ],
+      "black_swan_alert": {
+        "is_alert": false,
+        "category": null,
+        "severity": null,
+        "alert_reason": null
+      }
+    }
+  ]
+}
